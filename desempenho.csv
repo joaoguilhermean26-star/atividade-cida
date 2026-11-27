@@ -1,0 +1,16 @@
+data,modulo,usuarios,requisicoes,tempo,erros,avaliacao
+01/09,Login,120,850,420,8,Satisfatória
+01/09,Pedidos,180,1200,680,15,Regular
+01/09,Relatórios,150,920,950,22,Insatisfatória
+02/09,Login,140,980,450,10,Satisfatória
+02/09,Pedidos,210,1450,720,19,Regular
+02/09,Relatórios,190,1100,1120,28,Insatisfatória
+03/09,Login,160,1050,490,12,Satisfatória
+03/09,Pedidos,230,1600,810,25,Regular
+03/09,Relatórios,220,1300,1280,35,Insatisfatória
+04/09,Login,170,1120,510,13,Satisfatória
+04/09,Pedidos,250,1750,890,31,Insatisfatória
+04/09,Relatórios,240,1450,1350,40,Insatisfatória
+05/09,Login,180,1200,530,15,Regular
+05/09,Pedidos,270,1900,940,38,Insatisfatória
+05/09,Relatórios,260,1600,1420,46,Insatisfatória
